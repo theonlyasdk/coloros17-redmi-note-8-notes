@@ -1,0 +1,6 @@
+id=ginkgo_c17_perf
+name=ColorOS 17 ginkgo Perf Fix
+version=v1.0
+versionCode=1
+author=theonlyasdk
+description=Fixes SurfaceFlinger client composition cache, 60Hz SF durations, missing Perf HAL 2.2 calls, horae/oplus_gaia, USAP pool, swappiness, ZRAM, schedutil, Adreno 610 floor, and cfq->deadline on Redmi Note 8 (ginkgo).
