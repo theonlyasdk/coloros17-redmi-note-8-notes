@@ -133,6 +133,8 @@ Even after fixing all of these issues, a cross-device port on a 2019 4 GB phone 
 
 ## Repository Contents
 
+- Pre-built downloads (`ginkgo_c17_perf-v1.0.zip`, `IChargerFix-v1.0.apk`, `BlurOptimizer-v1.0.apk`) are available on the [Releases page](https://github.com/theonlyasdk/coloros17-redmi-note-8-notes/releases/latest).
 - [adb-scripts/](adb-scripts/) — Non-root ADB optimization script, root debloat script, and package restore script.
 - [magisk-module/](magisk-module/) — The `ginkgo_c17_perf` Magisk module (`module.prop`, `post-fs-data.sh`, `service.sh`, and `powerhint.json` edit notes).
 - [lsposed-hooks/](lsposed-hooks/) — Source code and build notes for `IChargerFix` and `BlurOptimizer` (for [Vector](https://github.com/JingMatrix/Vector) / LSPosed).
+- [LICENSE](LICENSE) — MIT License.
